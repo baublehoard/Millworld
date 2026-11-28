@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="SCORMLY-course-64aae693-a94f-46c8-b258-b835ad4c3bb9" version="1"
+  xmlns="http://www.imsglobal.org/xsd/imscp_v1p1"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3"
+  xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3"
+  xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3"
+  xmlns:imsss="http://www.imsglobal.org/xsd/imsss"
+  xmlns:lom="http://ltsc.ieee.org/xsd/LOM"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd http://ltsc.ieee.org/xsd/LOM lom.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>2004 4th Edition</schemaversion>
+    <lom:lom>
+      <lom:general>
+        <lom:title><lom:string language="en">Millworld</lom:string></lom:title>
+        <lom:language>en</lom:language>
+        <lom:description><lom:string language="en">Millworld tackles difficult topics with graphic scenes and scenarios. Young readers or those who may have a hard time with extreme topics should go elsewhere.</lom:string></lom:description>
+      </lom:general>
+    </lom:lom>
+  </metadata>
+  <organizations default="ORG-1">
+    <organization identifier="ORG-1">
+      <title>Millworld</title>
+      <item identifier="ITEM-1" identifierref="RES-1">
+        <title>Millworld</title>
+        <imsss:sequencing>
+          <imsss:objectives>
+            <imsss:primaryObjective objectiveID="PRIMARYOBJ">
+            </imsss:primaryObjective>
+            <imsss:objective objectiveID="QUIZ_block-b4dfcae6-70f6-469a-ba55-e08bdfefe938" />
+          </imsss:objectives>
+          <imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true" />
+        </imsss:sequencing>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-1" type="webcontent" adlcp:scormType="sco" href="index.html">
+      <file href="index.html" />
+      <file href="player.css" />
+      <file href="player.js" />
+      <file href="kit.css" />
+      <file href="scorm.js" />
+      <file href="course-data.js" />
+    </resource>
+  </resources>
+</manifest>
