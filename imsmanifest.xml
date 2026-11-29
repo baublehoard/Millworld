@@ -29,6 +29,8 @@
             <imsss:primaryObjective objectiveID="PRIMARYOBJ">
             </imsss:primaryObjective>
             <imsss:objective objectiveID="QUIZ_block-b4dfcae6-70f6-469a-ba55-e08bdfefe938" />
+            <imsss:objective objectiveID="QUIZ_block-63bdfa6f-8664-4ac7-b274-8ce863569373" />
+            <imsss:objective objectiveID="QUIZ_block-be093f5d-cc40-489a-bc33-e8894fc04d34" />
           </imsss:objectives>
           <imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true" />
         </imsss:sequencing>
