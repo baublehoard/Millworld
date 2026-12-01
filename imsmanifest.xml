@@ -31,6 +31,7 @@
             <imsss:objective objectiveID="QUIZ_block-b4dfcae6-70f6-469a-ba55-e08bdfefe938" />
             <imsss:objective objectiveID="QUIZ_block-63bdfa6f-8664-4ac7-b274-8ce863569373" />
             <imsss:objective objectiveID="QUIZ_block-be093f5d-cc40-489a-bc33-e8894fc04d34" />
+            <imsss:objective objectiveID="QUIZ_block-a5008037-c5c5-4e35-a0b8-e1d087729081" />
           </imsss:objectives>
           <imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true" />
         </imsss:sequencing>
@@ -46,6 +47,7 @@
       <file href="scorm.js" />
       <file href="course-data.js" />
       <file href="assets/images/5de53b2c-89eb-4091-8358-c5b21919b867.png" />
+      <file href="assets/images/7d75682f-ae4f-457d-ba27-00efdae3699c.png" />
     </resource>
   </resources>
 </manifest>
